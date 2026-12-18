@@ -17,3 +17,30 @@ me and my hg lowkey
 wd ichi x val saki = holy peak
 <img width="736" height="521" alt="1000325975" src="https://github.com/user-attachments/assets/8d0d4591-9c36-41c2-84b0-1dbec05c583a" />
 hi there irumatsu-ers
+
+<img width="668" height="674" alt="1000325750" src="https://github.com/user-attachments/assets/1a63326d-2b48-4fb9-b573-d9f403fc1002" />
+i miss u tenko. the potential you had
+<img width="736" height="796" alt="1000326111" src="https://github.com/user-attachments/assets/2dd85911-2504-4d18-b567-0319bc39873a" />
+^ shoutout to @Yaoi-shihoan for making this gem
+<img width="736" height="736" alt="1000326413" src="https://github.com/user-attachments/assets/4899d660-0786-44dd-b1ad-4ec6d415a16b" />
+<img width="736" height="736" alt="1000326414" src="https://github.com/user-attachments/assets/ab613a4b-835d-49e3-a03f-8f911ecaa513" />
+^^ WOOF WOOF WOOF BARK BARK WOOF ARF BARK BARK BARK
+
+ichisaki dump below
+<img width="577" height="531" alt="1000325910" src="https://github.com/user-attachments/assets/e1c72f7c-b672-489b-8a3e-99fb173357e0" />
+<img width="736" height="736" alt="1000323493" src="https://github.com/user-attachments/assets/2c4e4f8e-bff1-4dcf-8fcc-c272164409e8" />
+<img width="736" height="736" alt="1000011295" src="https://github.com/user-attachments/assets/40193f75-dd2e-45ae-8adf-ac5cf5765acd" />
+<img width="736" height="736" alt="1000320504" src="https://github.com/user-attachments/assets/7e0af43b-b75a-4884-bdda-62736d7a44ea" />
+<img width="736" height="981" alt="1000008154" src="https://github.com/user-attachments/assets/364b63f4-e1e8-4136-b3b3-367ed6de6f16" />
+<img width="1080" height="623" alt="1000003138" src="https://github.com/user-attachments/assets/74ed79d9-cd1b-4548-9e2e-b03739e4e58b" />
+<img width="1080" height="623" alt="1000003139" src="https://github.com/user-attachments/assets/d5b4bd61-deee-40da-b395-6bafd9632a86" />
+<img width="1079" height="626" alt="1000003140" src="https://github.com/user-attachments/assets/f5865ce0-3810-4c3a-9b43-bb45cc2d8593" />
+<img width="736" height="736" alt="1000011298" src="https://github.com/user-attachments/assets/a26d13ba-de83-49d7-9644-4f6e86ada621" />
+<img width="735" height="333" alt="1000326424" src="https://github.com/user-attachments/assets/03e0a099-bbe0-48a0-81a7-33e60cfbd0bb" />
+![1000326425](https://github.com/user-attachments/assets/df1bd29e-f8d1-4bf8-ba48-f99a8d5f27ff)
+<img width="736" height="736" alt="1000326426" src="https://github.com/user-attachments/assets/ff2f49ab-203e-4083-867b-35728a51f686" />
+<img width="736" height="552" alt="1000326427" src="https://github.com/user-attachments/assets/cd1ac7f7-8d41-4516-8ac3-39ebd2052540" />
+<img width="736" height="736" alt="1000326428" src="https://github.com/user-attachments/assets/199d8aae-2b4e-48d0-ab49-9e1dd2913665" />
+<img width="736" height="438" alt="1000326429" src="https://github.com/user-attachments/assets/d9f73019-55cf-4353-b243-5c7fece63713" />
+<img width="736" height="736" alt="1000326430" src="https://github.com/user-attachments/assets/758e9243-6d6a-48c3-82d0-35653d5f0edf" />
+can you guys tell that i like ichisaki. No? Ok...
