@@ -47,3 +47,6 @@ can you guys tell that i like ichisaki. No? Ok...
 <img width="1080" height="1412" alt="1000326494" src="https://github.com/user-attachments/assets/04fff207-c78e-4c3d-88dd-fb492a7ee58e" />
 <img width="2048" height="945" alt="1000326493" src="https://github.com/user-attachments/assets/62b080cb-4333-418f-8714-10ba1d1f9a54" />
 ichika LOCK IN BRO 😭😭😭 he wants that cookie so effing bad
+
+
+lowk missing my ex ahahahahah (will be deleting this later ok) 
