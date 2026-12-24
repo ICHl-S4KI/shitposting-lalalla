@@ -51,3 +51,5 @@ ichika LOCK IN BRO 😭😭😭 he wants that cookie so effing bad
 
 <img width="679" height="542" alt="1000326469" src="https://github.com/user-attachments/assets/f228d60b-78d2-4735-ab93-2be943c4c2c6" />
 they are going to SLAUGHTER her for shiho7
+
+(deleting ts later) im lowk feeling very suicidal right now hahahah. send help pls
