@@ -49,4 +49,5 @@ can you guys tell that i like ichisaki. No? Ok...
 ichika LOCK IN BRO 😭😭😭 he wants that cookie so effing bad
 
 
-lowk missing my ex ahahahahah (will be deleting this later ok) 
+<img width="679" height="542" alt="1000326469" src="https://github.com/user-attachments/assets/f228d60b-78d2-4735-ab93-2be943c4c2c6" />
+they are going to SLAUGHTER her for shiho7
