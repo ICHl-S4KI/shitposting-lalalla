@@ -52,4 +52,8 @@ ichika LOCK IN BRO 😭😭😭 he wants that cookie so effing bad
 <img width="679" height="542" alt="1000326469" src="https://github.com/user-attachments/assets/f228d60b-78d2-4735-ab93-2be943c4c2c6" />
 they are going to SLAUGHTER her for shiho7
 
-(deleting ts later) im lowk feeling very suicidal right now hahahah. send help pls
+<img width="1080" height="436" alt="1000326538" src="https://github.com/user-attachments/assets/8c44c769-d5d3-4267-9893-0196ac7fc6f3" />
+miu the pervert
+<img width="734" height="218" alt="1000326508" src="https://github.com/user-attachments/assets/53b56105-d71a-45eb-a3e1-4f59969ab4fc" />
+![1000010281](https://github.com/user-attachments/assets/59c52644-b9ab-400b-8838-b3f4b97ed3d3)
+cred to shihotistic on twt
